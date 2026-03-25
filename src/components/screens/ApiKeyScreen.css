@@ -1,0 +1,100 @@
+/* API Key Screen Styles */
+.apikey-screen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+  transition: opacity 0.8s ease;
+}
+.apikey-exit {
+  opacity: 0;
+}
+
+.apikey-modal {
+  position: relative;
+  z-index: 10;
+  max-width: 520px;
+  width: 90%;
+  padding: 48px 40px;
+  border-radius: var(--radius-xl);
+  text-align: center;
+  animation: fadeInUp 0.6s ease;
+}
+
+.apikey-ornament {
+  font-size: 1.8rem;
+  color: var(--accent-gold);
+  margin-bottom: 16px;
+  animation: breathe 3s ease-in-out infinite;
+}
+
+.apikey-title {
+  font-family: var(--font-title);
+  font-size: 1.6rem;
+  color: var(--accent-gold);
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.apikey-description {
+  font-family: var(--font-narrative);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.apikey-input-wrapper {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.apikey-input {
+  padding-right: 44px;
+  text-align: center;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+}
+
+.apikey-visibility-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 4px;
+  transition: color var(--transition-fast);
+}
+.apikey-visibility-toggle:hover {
+  color: var(--accent-gold);
+}
+
+.apikey-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: rgba(239, 83, 80, 0.1);
+  border: 1px solid rgba(239, 83, 80, 0.3);
+  border-radius: var(--radius-md);
+  color: var(--accent-danger);
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+  animation: shake 0.3s ease;
+}
+.apikey-error-icon {
+  font-size: 1rem;
+}
+
+.apikey-submit {
+  width: 100%;
+  padding: 14px;
+  font-size: 0.95rem;
+  gap: 12px;
+}

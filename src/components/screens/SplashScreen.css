@@ -1,0 +1,118 @@
+/* Splash Screen Styles */
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0a0a1a 0%, #12102a 40%, #1a0e2e 60%, #0a0a1a 100%);
+  overflow: hidden;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.splash-exit {
+  opacity: 0;
+  transform: scale(1.05);
+}
+
+.splash-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.splash-title-container {
+  text-align: center;
+}
+
+.splash-title {
+  font-family: var(--font-title);
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 900;
+  color: var(--accent-gold);
+  letter-spacing: 4px;
+  animation: titleGlow 4s ease-in-out infinite, fadeInDown 1.5s ease;
+  background: linear-gradient(
+    135deg,
+    var(--accent-gold-dim) 0%,
+    var(--accent-gold-bright) 30%,
+    var(--accent-gold) 50%,
+    var(--accent-ethereal) 80%,
+    var(--accent-gold-bright) 100%
+  );
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: titleGlow 4s ease-in-out infinite, fadeInDown 1.5s ease, shimmerTitle 6s ease infinite;
+}
+
+@keyframes shimmerTitle {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.splash-subtitle {
+  font-family: var(--font-narrative);
+  font-size: clamp(0.9rem, 2vw, 1.3rem);
+  color: var(--text-secondary);
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  margin-top: 12px;
+  animation: fadeIn 2s ease 0.5s both;
+}
+
+.splash-begin-btn {
+  padding: 14px 48px;
+  background: transparent;
+  border: 1px solid var(--accent-gold);
+  border-radius: var(--radius-md);
+  color: var(--accent-gold);
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  animation: fadeInUp 0.8s ease, pulseGlow 3s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+}
+.splash-begin-btn::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: linear-gradient(135deg, rgba(212, 168, 67, 0.15), transparent);
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+.splash-begin-btn:hover {
+  background: rgba(212, 168, 67, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 0 40px rgba(212, 168, 67, 0.4);
+}
+.splash-begin-btn:hover::before {
+  opacity: 1;
+}
+
+.splash-ambient-ring {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 168, 67, 0.08);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: breathe 6s ease-in-out infinite;
+}
+.splash-ambient-ring-2 {
+  width: 700px;
+  height: 700px;
+  border-color: rgba(123, 104, 238, 0.06);
+  animation-delay: -3s;
+  animation-duration: 8s;
+}

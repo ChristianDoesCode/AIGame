@@ -1,0 +1,72 @@
+/* Narrative Panel Styles */
+.narrative-panel {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0;
+  position: relative;
+  cursor: pointer;
+}
+
+.narrative-scene-art {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  max-height: 300px;
+  overflow: hidden;
+}
+.narrative-scene-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: fadeIn 1s ease;
+}
+.narrative-scene-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 60%, var(--bg-primary) 100%);
+}
+
+.narrative-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  margin: 16px 24px 0;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-gold);
+  border: 1px solid var(--border-ornate);
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+}
+.narrative-location-icon {
+  font-size: 0.6rem;
+}
+
+.narrative-text-area {
+  padding: 20px 32px 32px;
+}
+
+.narrative-text {
+  font-family: var(--font-narrative);
+  font-size: 1.05rem;
+  color: var(--text-narrative);
+  line-height: 1.9;
+  white-space: pre-line;
+}
+
+.narrative-cursor {
+  color: var(--accent-gold);
+  animation: breathe 0.8s ease-in-out infinite;
+  font-size: 1.05rem;
+}
+
+.narrative-processing {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 32px;
+  animation: fadeIn 0.3s ease;
+}

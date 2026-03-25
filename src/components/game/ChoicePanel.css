@@ -1,0 +1,55 @@
+/* Choice Panel Styles */
+.choice-panel {
+  flex-shrink: 0;
+  padding: 16px 24px 20px;
+  position: relative;
+}
+
+.choice-panel-border {
+  position: absolute;
+  top: 0; left: 24px; right: 24px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-ornate), transparent);
+}
+
+.choice-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.choice-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  text-align: left;
+  width: 100%;
+  font-family: var(--font-dialogue);
+  font-size: 0.9rem;
+}
+
+.choice-icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+  width: 24px;
+  text-align: center;
+}
+
+.choice-text {
+  flex: 1;
+  color: var(--text-primary);
+}
+
+.choice-risk-badge {
+  font-size: 0.8rem;
+  flex-shrink: 0;
+  animation: breathe 1.5s ease-in-out infinite;
+}
+
+.choice-card:disabled {
+  opacity: 0.5;
+  cursor: wait;
+  transform: none !important;
+  box-shadow: none !important;
+}

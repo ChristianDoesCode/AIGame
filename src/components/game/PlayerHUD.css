@@ -1,0 +1,149 @@
+/* Player HUD Styles */
+.player-hud {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--border-glass);
+  z-index: var(--z-hud);
+  flex-shrink: 0;
+}
+
+.hud-portrait-frame {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid var(--border-ornate);
+  flex-shrink: 0;
+}
+.hud-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hud-portrait-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-tertiary);
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  color: var(--accent-gold);
+}
+.hud-level-badge {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  font-family: var(--font-ui);
+}
+
+.hud-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 180px;
+}
+.hud-name-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.hud-name {
+  font-family: var(--font-title);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+.hud-title {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hud-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.hud-bars .status-bar {
+  height: 6px;
+}
+
+.hud-corruption-meter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 80px;
+}
+.hud-meter-label {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 0.6rem;
+}
+.hud-corruption-meter .status-bar {
+  width: 100%;
+  height: 5px;
+}
+
+.hud-quest-tracker {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-left: auto;
+  text-align: right;
+  min-width: 0;
+}
+.hud-quest-label {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-dim);
+}
+.hud-quest-name {
+  font-family: var(--font-dialogue);
+  font-size: 0.8rem;
+  color: var(--accent-gold);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.hud-nav {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.hud-nav-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-glass-light);
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+.hud-nav-btn:hover {
+  border-color: var(--border-ornate);
+  background: rgba(212, 168, 67, 0.1);
+}
